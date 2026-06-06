@@ -1,0 +1,6 @@
+{
+  "name": "UD. Chandrakala - Portfolio",
+  "description": "Futuristic AI operating system and interactive 3D digital universe portfolio for UD. Chandrakala, CSE (Artificial Intelligence) student with standard ML demos, banking management, expense trackers, and an interactive Gemini AI assistant trained on her achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
